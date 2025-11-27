@@ -1,0 +1,210 @@
+.about-main {
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  color: white;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(-45deg, #0a0a0a, #1a1a2e, #16213e, #000000, #0d7377, #323232);
+}
+
+.about-overlay {
+  background: rgba(5, 5, 10, 0.88);
+  backdrop-filter: blur(6px);
+  padding: 80px 20px;
+}
+
+/* Hero Section */
+.about-hero {
+  text-align: center;
+  margin-bottom: 70px;
+  animation: fadeIn 1.2s ease;
+}
+
+.about-hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.about-hero span {
+  color: whitesmoke
+  
+}
+
+.about-tagline {
+  font-size: 1.3rem;
+  color: #ddd;
+  margin-top: 15px;
+}
+
+/* Story Section */
+.about-story {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-bottom: 100px;
+}
+
+.story-text {
+  max-width: 500px;
+}
+
+.story-text h2 {
+  font-size: 2rem;
+  color: #00ffff;
+  margin-bottom: 15px;
+}
+
+.story-text p {
+  font-size: 1.1rem;
+  color: #ccc;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.story-image img {
+  width: 400px;
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(0, 255, 255, 0.3);
+}
+
+/* Features */
+.about-features {
+  text-align: center;
+  margin-bottom: 100px;
+}
+
+.about-features h2 {
+  font-size: 2rem;
+  color: #00ffff;
+  margin-bottom: 40px;
+}
+
+.feature-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.feature-card {
+  width: 250px;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 25px;
+  border-radius: 18px;
+  transition: 0.3s;
+}
+
+.feature-card:hover {
+  background: linear-gradient(90deg, #0077ff, #00ffff);
+  color: #111;
+  transform: translateY(-8px);
+}
+
+.feature-icon {
+  font-size: 2.5rem;
+  color: #00ffff;
+  margin-bottom: 10px;
+}
+
+/* Vision Section */
+.about-vision {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-bottom: 100px;
+}
+
+.vision-text {
+  max-width: 500px;
+}
+
+.vision-text h2 {
+  font-size: 2rem;
+  color: #00ffff;
+  margin-bottom: 15px;
+}
+
+.vision-text p {
+  font-size: 1.1rem;
+  color: #ccc;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.vision-image img {
+  width: 400px;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(0, 255, 255, 0.25);
+}
+
+/* Footer */
+.about-footer {
+  text-align: center;
+  margin-top: 60px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  padding-top: 40px;
+}
+
+.about-footer h2 {
+  font-size: 2rem;
+  color: #00ffff;
+  margin-bottom: 15px;
+}
+
+.about-footer p {
+  color: #ccc;
+  font-size: 1.1rem;
+  margin-bottom: 25px;
+}
+
+.about-btn {
+  background: linear-gradient(90deg, #00ffff, #0077ff);
+  padding: 12px 28px;
+  border-radius: 40px;
+  text-decoration: none;
+  color: #111;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.about-btn:hover {
+  transform: scale(1.05);
+  background: linear-gradient(90deg, #0077ff, #00ffff);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .story-image img,
+  .vision-image img {
+    width: 300px;
+  }
+
+  .feature-card {
+    width: 90%;
+  }
+
+  .about-hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .about-tagline {
+    font-size: 1rem;
+  }
+}

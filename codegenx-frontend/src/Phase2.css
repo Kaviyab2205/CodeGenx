@@ -1,0 +1,244 @@
+/* -------------------- Global Layout -------------------- */
+.phase2-container {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 2rem 1rem;
+  background: radial-gradient(circle at center, #0a0f24, #000618);
+  transition: 0.4s ease-in-out;
+  color: #fff;
+}
+
+/* 🌞 Light Mode */
+.phase2-container.light {
+  background: #f4faff;
+  color: #111;
+}
+
+/* -------------------- Theme Toggle -------------------- */
+.theme-toggle-btn {
+  position: fixed;
+  top: 18px;
+  right: 18px;
+  padding: 10px 18px;
+  font-weight: 700;
+  border-radius: 10px;
+  cursor: pointer;
+  border: none;
+  background: #00eaff;
+  color: #000;
+  transition: 0.3s;
+}
+.theme-toggle-btn:hover {
+  background: #00bcd4;
+}
+
+/* -------------------- Main Card -------------------- */
+.phase2-card {
+  width: 90%;
+  max-width: 950px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(0, 234, 255, 0.5);
+  padding: 25px;
+  border-radius: 16px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 0 25px rgba(0, 234, 255, 0.35);
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+.phase2-title {
+  font-size: 28px;
+  font-weight: bold;
+  text-shadow: 0 0 15px #00eaff;
+}
+
+.top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.back-btn {
+  padding: 8px 18px;
+  font-weight: 600;
+  background: transparent;
+  border: 1px solid #00eaff;
+  color: #00eaff;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.back-btn:hover {
+  background: #00eaff;
+  color: #000;
+}
+
+/* -------------------- Textarea -------------------- */
+.phase2-textarea {
+  width: 100%;
+  min-height: 120px;
+  margin-top: 16px;
+  border-radius: 12px;
+  padding: 14px;
+  resize: vertical;
+  font-size: 15px;
+  border: 1px solid #00eaff;
+  background: rgba(0, 234, 255, 0.06);
+  color: #fff;
+  backdrop-filter: blur(6px);
+  transition: 0.3s;
+}
+.phase2-container.light .phase2-textarea {
+  background: #fff;
+  color: #000;
+}
+.phase2-textarea:focus {
+  box-shadow: 0 0 15px #00eaff;
+  outline: none;
+}
+
+/* -------------------- Buttons Row -------------------- */
+.buttons-row {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.generate-btn,
+.compare-toggle-btn {
+  padding: 10px 22px;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  border: none;
+  background: #00eaff;
+  color: #000;
+  transition: 0.3s;
+}
+.generate-btn:hover,
+.compare-toggle-btn:hover {
+  background: #00bcd4;
+}
+
+/* -------------------- Solution Box -------------------- */
+.carousel-view {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.solution-box {
+  width: 100%;
+  max-height: 480px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: rgba(0, 0, 0, 0.35);
+  border: 1px solid #00eaff;
+  border-radius: 12px;
+  padding: 18px;
+  overflow: hidden;
+}
+
+.solution-heading {
+  text-align: center;
+  text-shadow: 0 0 10px #00eaff;
+}
+
+.code-container {
+  max-height: 280px;
+  overflow-y: auto;
+  border: 1px solid rgba(0, 234, 255, 0.4);
+  border-radius: 10px;
+  padding: 10px;
+}
+
+/* Scrollbar */
+.code-container::-webkit-scrollbar {
+  width: 8px;
+}
+.code-container::-webkit-scrollbar-thumb {
+  background: #00eaff;
+  border-radius: 10px;
+}
+
+/* -------------------- Explanation & Actions -------------------- */
+.solution-explanation {
+  color: #9cf4ff;
+  font-size: 14px;
+  margin-top: 5px;
+  text-align: center;
+}
+
+.solution-actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.solution-actions button {
+  padding: 8px 14px;
+  border-radius: 10px;
+  background: transparent;
+  border: 1px solid #00eaff;
+  color: #00eaff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.solution-actions button:hover {
+  background: #00eaff;
+  color: #000;
+}
+
+/* -------------------- Dot Navigation -------------------- */
+.dot-nav {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  background: #0097a7;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.active-dot {
+  background: #00eaff;
+  box-shadow: 0 0 10px #00eaff;
+}
+
+/* -------------------- Comparison View -------------------- */
+.comparison-view {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.comparison-card {
+  border: 1px solid #00eaff;
+  border-radius: 12px;
+  padding: 12px;
+  background: rgba(0, 235, 255, 0.05);
+}
+
+/* -------------------- Animation -------------------- */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

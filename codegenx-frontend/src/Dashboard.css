@@ -1,0 +1,177 @@
+/* Dashboard Container */
+.dashboard {
+  min-height: 100vh;
+  padding: 50px 20px;
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #f1f1f1;
+  position: relative;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* User Progress Box (XP + Level + Streak) */
+.user-progress {
+  position: absolute;
+  top: 20px;
+  right: 25px;
+  display: flex;
+  gap: 20px;
+  font-size: 1.1rem;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 10px 20px;
+  border-radius: 12px;
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255,255,255,0.15);
+}
+
+/* Title */
+.title {
+  font-size: 3rem;
+  margin-bottom: 8px;
+  background: linear-gradient(90deg, #ffdd00, #ff00d4);
+  background-clip: text;
+  color: transparent;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+
+}
+
+.subtitle {
+  color: #e8e8e8;
+  margin-bottom: 20px;
+  font-size: 1.2rem;
+}
+
+/* Topic Search Input */
+.topic-search {
+  width: 300px;
+  padding: 10px 15px;
+  margin-bottom: 30px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  color: #100f0f;
+}
+
+/* Cards Grid */
+.topics-grid {
+  width: 92%;
+  max-width: 1100px;
+  display: grid;
+  gap: 25px;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+}
+
+/* Topic Cards */
+.topic-card {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+  padding: 20px;
+  cursor: pointer;
+  backdrop-filter: blur(12px);
+  transition: 0.3s;
+  border: 2px solid rgba(255,255,255,0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: left;
+  position: relative;
+  overflow: hidden;
+}
+
+.topic-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 0 25px #00eaff;
+  border-image: linear-gradient(45deg, #ffdd00, #ff00d4) 1;
+}
+
+/* Card Title & Description */
+.topic-title {
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin-bottom: 6px;
+  text-align: left;
+}
+
+.topic-desc {
+  font-size: 0.95rem;
+  opacity: 0.8;
+  margin-bottom: 12px;
+  text-align: left;
+}
+
+/* Stars & Badge */
+.topic-stars {
+  margin-top: 12px;
+  color: #ffd700;
+  font-size: 1.1rem;
+  text-align: right;
+}
+
+.badge {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: #00ffea;
+  font-weight: bold;
+  text-align: right;
+}
+
+/* Progress Bar */
+.progress-bar {
+  height: 8px;
+  background: rgba(255,255,255,0.15);
+  border-radius: 12px;
+  overflow: hidden;
+  margin-top: 10px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #ffdd00, #ff00d4);
+  width: 0;
+  border-radius: 12px;
+  transition: width 0.5s ease-in-out;
+}
+
+/* Card Appear Animation */
+.card-anim {
+  opacity: 0;
+  animation: cardIn 0.8s forwards ease-out;
+}
+
+@keyframes cardIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Responsive Tweaks */
+@media (max-width: 600px) {
+  .topic-search {
+    width: 90%;
+  }
+
+  .title {
+    font-size: 2.2rem;
+    align-items: center;
+  }
+
+  .subtitle {
+    font-size: 1rem;
+  }
+
+  .topic-card {
+    padding: 15px;
+    align-items: center;
+  }
+}

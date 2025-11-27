@@ -1,0 +1,212 @@
+.footer {
+  background: linear-gradient(135deg, #0d0d0f, #14161a, #0f1115);
+  color: #f8f8f8;
+  font-family: "Poppins", sans-serif;
+  position: relative;
+  overflow: hidden;
+  padding: 0;
+}
+
+/* --- Glowing animated background --- */
+.footer::before {
+  content: "";
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(0, 255, 200, 0.25), transparent 70%);
+  top: -100px;
+  right: -100px;
+  animation: glowShift 8s infinite alternate ease-in-out;
+  z-index: 0;
+}
+
+@keyframes glowShift {
+  from { transform: translate(0, 0) scale(1); }
+  to { transform: translate(-50px, 50px) scale(1.2); }
+}
+
+/* --- Top CTA Section --- */
+.footer-cta {
+  text-align: center;
+  padding: 50px 20px;
+  background: linear-gradient(90deg, #00bcd4, #00e6b8);
+  color: #000;
+  z-index: 2;
+}
+
+.footer-cta h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.footer-cta p {
+  font-size: 1rem;
+  margin-bottom: 20px;
+}
+
+.cta-btn {
+  display: inline-block;
+  background: #000;
+  color: #00e6b8;
+  padding: 10px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.cta-btn:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 15px #00e6b8;
+}
+
+/* --- Main Footer Content --- */
+.footer-main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  padding: 50px 20px;
+  z-index: 2;
+  position: relative;
+}
+
+.footer-column {
+  flex: 1 1 250px;
+  margin: 20px;
+  min-width: 230px;
+}
+
+.footer-column h3,
+.footer-column h4 {
+  color: #00e6b8;
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  border-left: 3px solid #00e6b8;
+  padding-left: 8px;
+  text-transform: uppercase;
+}
+
+.footer-column p {
+  font-size: 0.95rem;
+  color: #ddd;
+  line-height: 1.6;
+}
+
+/* --- Links --- */
+.footer-column a {
+  display: block;
+  color: #bbb;
+  text-decoration: none;
+  margin-bottom: 8px;
+  transition: all 0.3s ease;
+}
+
+.footer-column a:hover {
+  color: #00e6b8;
+  transform: translateX(5px);
+}
+
+/* --- Newsletter --- */
+.footer-column form {
+  display: flex;
+  flex-wrap: nowrap;
+  margin-top: 10px;
+}
+
+.footer-column input {
+  flex: 1;
+  padding: 10px 15px;
+  border-radius: 30px 0 0 30px;
+  border: none;
+  outline: none;
+  background: #1a1a1a;
+  color: #fff;
+}
+
+.footer-column button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 0 30px 30px 0;
+  background: #00e6b8;
+  color: #000;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.footer-column button:hover {
+  background: #00bcd4;
+}
+
+/* --- Social Icons --- */
+.social-icons {
+  margin-top: 15px;
+  display: flex;
+  gap: 15px;
+}
+
+.social-icons a {
+  font-size: 1.4rem;
+  color: #f8f8f8;
+  transition: transform 0.3s, color 0.3s;
+}
+
+.social-icons a:hover {
+  color: #00e6b8;
+  transform: scale(1.2);
+}
+
+/* --- Bottom Footer --- */
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  text-align: center;
+  padding: 20px 10px;
+  background: #0d0d0f;
+  color: #aaa;
+}
+
+.footer-bottom-links {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.footer-bottom-links a {
+  color: #bbb;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.3s;
+}
+
+.footer-bottom-links a:hover {
+  color: #00e6b8;
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+  .footer-main {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-column {
+    margin: 15px auto;
+  }
+
+  .footer-column form {
+    flex-direction: column;
+  }
+
+  .footer-column input, .footer-column button {
+    border-radius: 30px;
+    width: 100%;
+    margin-top: 5px;
+  }
+
+  .footer-bottom-links {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

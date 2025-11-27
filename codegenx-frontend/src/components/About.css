@@ -1,0 +1,181 @@
+.about-section {
+    /* Existing properties */
+    background-color: #e0e0e0;
+    color: #e0e0e0; /* Note: you probably want to change this color for contrast */
+    padding: 100px 8%;
+    font-family: "Poppins", sans-serif;
+    overflow-x: hidden;
+    
+    /* New background image properties */
+background-image: url('../images/bg1.jpeg'); /* **<-- CHANGE THIS TO YOUR ACTUAL FILE PATH** */
+    background-size: cover; /* **Scales the image to cover the entire section** */
+    background-position: center; /* **Centers the image** */
+    background-repeat: no-repeat; /* **Prevents the image from tiling** */
+}
+
+/* ===== Header ===== */
+.about-header {
+  text-align: center;
+  margin-bottom: 80px;
+  animation: fadeInDown 1s ease-in-out;
+}
+
+.about-header h2 {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #00e5ff;
+  text-shadow: 0 0 15px rgba(0, 229, 255, 0.5);
+  letter-spacing: 1.5px;
+}
+
+.about-header p {
+  margin-top: 15px;
+  font-size: 1.2rem;
+  color: #b0bec5;
+  max-width: 700px;
+  margin-inline: auto;
+  line-height: 1.7;
+}
+
+/* ===== Row Layout ===== */
+.about-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 100px;
+  gap: 60px;
+  transition: all 0.5s ease;
+  position: relative;
+  border-radius: 25px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(8px);
+  padding: 40px 50px;
+  box-shadow: 0 0 30px rgba(0, 255, 255, 0.08);
+}
+
+.about-row.reverse {
+  flex-direction: row-reverse;
+}
+
+/* ===== Text ===== */
+.about-text {
+  flex: 1;
+  animation: fadeInLeft 1.2s ease;
+}
+
+.about-text h3 {
+  font-size: 2.2rem;
+  margin-bottom: 15px;
+  color: #00bcd4;
+  position: relative;
+}
+
+.about-text h3::after {
+  content: "";
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  width: 60px;
+  height: 3px;
+  background: #00e5ff;
+  border-radius: 2px;
+}
+
+.about-text p {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #d0d0d0;
+  margin-top: 20px;
+}
+
+/* ===== Image ===== */
+.about-img {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: fadeInRight 1.2s ease;
+}
+
+.about-img img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 20px;
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+  box-shadow: 0 10px 40px rgba(0, 255, 255, 0.2);
+}
+
+.about-img img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 20px 60px rgba(0, 255, 255, 0.4);
+}
+
+/* ===== Animations ===== */
+@keyframes fadeInDown {
+  0% {
+    transform: translateY(-30px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeInLeft {
+  0% {
+    transform: translateX(-50px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeInRight {
+  0% {
+    transform: translateX(50px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 900px) {
+  .about-row {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px 25px;
+  }
+
+  .about-text h3::after {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .about-img img {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 500px) {
+  .about-header h2 {
+    font-size: 2.3rem;
+  }
+
+  .about-header p {
+    font-size: 1rem;
+  }
+
+  .about-text h3 {
+    font-size: 1.7rem;
+  }
+
+  .about-text p {
+    font-size: 0.95rem;
+  }
+}

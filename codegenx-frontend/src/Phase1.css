@@ -1,0 +1,90 @@
+/* 🌈 Light neon animated gradient background */
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&display=swap');
+
+.phase1-gradient {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+background: 
+    linear-gradient(135deg, rgba(90, 93, 92, 0.8), rgba(56, 56, 56, 0.8), rgba(50, 3, 237, 0.8)),
+    url('../img/phaseimg.jpg');
+  
+
+
+  background-size: 300% 300%;
+ 
+  overflow: hidden;
+}
+
+@keyframes lightGradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* 🌟 Neon glow pastel circles */
+.phase1-gradient::before,
+.phase1-gradient::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(140px);
+  opacity: 0.6;
+  animation: float 12s infinite ease-in-out alternate;
+  z-index: 0;
+}
+
+.phase1-gradient::before {
+  width: 350px;
+  height: 350px;
+  top: 15%;
+  left: 20%;
+  background: rgba(0, 200, 255, 0.5); /* cyan glow */
+}
+
+.phase1-gradient::after {
+  width: 450px;
+  height: 450px;
+  bottom: 15%;
+  right: 20%;
+  background: linear-gradient(90deg, #72baed, #6f8ea0);
+}
+
+@keyframes float {
+  from { transform: translateY(0px) translateX(0px); }
+  to { transform: translateY(-40px) translateX(40px); }
+}
+
+/* 🧊 Glass neon card */
+.glass-card {
+  position: relative;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 24px;
+  padding: 2rem;
+  box-shadow: 0 0 25px rgba(0, 200, 255, 0.3),
+              0 0 45px rgba(255, 100, 200, 0.3);
+  backdrop-filter: blur(12px);
+  border: 2px solid rgba(255, 255, 255, 0.6);
+  color: #333;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  z-index: 1;
+}
+
+.glass-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 35px rgba(0, 200, 255, 0.6),
+              0 0 55px rgba(255, 100, 200, 0.6);
+}
+/* 🔵 Solution text style */
+.solution-text {
+  color: #0056ff; /* Bright blue */
+  font-family: 'Fira Code', 'JetBrains Mono', 'Courier New', monospace;
+  font-size: 1.2rem;   /* ⬅️ Increased from 1rem */
+  font-weight: 600;
+  line-height: 1.8;
+  text-shadow: 0 0 8px rgba(0, 86, 255, 0.3);
+  transition: color 0.3s ease, text-shadow 0.3s ease, transform 0.2s ease;
+}
+

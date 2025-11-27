@@ -1,0 +1,193 @@
+/* ---------- Main Container ---------- */
+.home-main {
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  font-family: 'Segoe UI', sans-serif;
+  color: #fff;
+  padding: 50px 20px;
+  display: flex;
+  justify-content: center;
+}
+.container {
+  max-width: 1200px;
+  width: 100%;
+}
+
+/* ---------- Hero Section ---------- */
+.hero {
+  text-align: center;
+  margin-bottom: 50px;
+}
+.hero-title {
+  font-size: 3rem;
+  font-weight: bold;
+  text-shadow: 1px 1px 10px rgba(0,0,0,0.7);
+}
+.hero-desc {
+  font-size: 1.2rem;
+  margin-top: 10px;
+  color :rgb(223, 218, 218);
+}
+
+/* ---------- Counters ---------- */
+.counters {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  margin-bottom: 50px;
+}
+.counter-card {
+  background: rgba(0,0,0,0.6);
+  padding: 20px 30px;
+  border-radius: 15px;
+  min-width: 160px;
+  margin: 10px;
+  text-align: center;
+  transition: transform 0.3s, background 0.3s;
+}
+.counter-card:hover {
+  transform: translateY(-5px);
+  background: rgba(0,0,0,0.8);
+}
+.counter-card h2 {
+  font-size: 2rem;
+  margin-bottom: 5px;
+  color: #ff6333;
+}
+
+/* ---------- Phase Cards ---------- */
+.card-group {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 50px;
+}
+.phase-card {
+  background: rgba(0,0,0,0.7);
+  flex: 1 1 220px;
+  margin: 10px;
+  padding: 25px;
+  border-radius: 15px;
+  text-decoration: none;
+  color: #fff;
+  transition: transform 0.3s, background 0.3s;
+}
+.phase-card:hover {
+  transform: translateY(-7px);
+  background: rgba(0,0,0,0.85);
+}
+.phase-icon {
+  font-size: 2.2rem;
+  margin-bottom: 15px;
+}
+
+/* ---------- CTA Buttons ---------- */
+.cta-group {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 60px;
+}
+.cta-btn {
+  text-decoration: none;
+  padding: 12px 35px;
+  border-radius: 10px;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+.cta-btn.start {
+  background: linear-gradient(135deg,#ff7f50,#ff4500);
+  color: #fff;
+}
+.cta-btn.start:hover {
+  background: linear-gradient(135deg,#ff6333,#e63e00);
+}
+.cta-btn.explore {
+  background: linear-gradient(135deg,#4caf50,#087f23);
+  color: #fff;
+}
+.cta-btn.explore:hover {
+  background: linear-gradient(135deg,#3e8e41,#056f1c);
+}
+
+/* ---------- Platforms Section ---------- */
+.platforms-section {
+  background: rgba(0,0,0,0.6);
+  padding: 40px 20px;
+  border-radius: 15px;
+  text-align: center;
+  margin-bottom: 50px;
+  
+}
+.platforms-section h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #fff;
+}
+.platforms-section p {
+  margin-bottom: 30px;
+}
+.platform-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.platform-card {
+  background: rgba(255,255,255,0.1);
+  padding: 25px 20px;
+  border-radius: 15px;
+  min-width: 180px;
+  flex: 1 1 200px;
+  text-decoration: none;
+  color: #fff;
+  transition: transform 0.3s, background 0.3s;
+}
+.platform-card:hover {
+  transform: translateY(-5px);
+  background: rgba(255,255,255,0.2);
+}
+.platform-card h3 {
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+.platform-card p {
+  font-size: 0.95rem;
+}
+.footer-cta {
+  background: #1a1a2e;
+  color: #fff;
+  text-align: center;
+  padding: 60px 20px;
+  margin-top: 80px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.footer-cta h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color:rgb(208, 206, 206)
+}
+
+.footer-cta p {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+  line-height: 1.5;
+}
+
+.footer-cta .cta-btn {
+  padding: 15px 35px;
+  font-size: 1rem;
+  background: #ff4d5a;
+  color: #fff;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.footer-cta .cta-btn:hover {
+  background: #ff1f3b;
+  transform: scale(1.05);
+}

@@ -1,0 +1,68 @@
+/* global */
+body { font-family: Inter, "Segoe UI", Roboto, sans-serif; margin:0; background:#f7fbff; color:#111; }
+.app-header { padding:18px 28px; display:flex; gap:12px; align-items:center; border-bottom:1px solid #e6edf7; background:white; box-shadow:0 1px 0 rgba(0,0,0,0.03);}
+.app-header h1 { margin:0; font-size:22px; letter-spacing:0.2px; }
+
+/* main container */
+.km-container { display:flex; padding:20px; gap:16px; align-items:flex-start; }
+
+/* left column & controls */
+.km-left { width:720px; }
+.km-controls { display:flex; gap:12px; align-items:center; margin-bottom:12px; }
+.lang-select select { padding:6px 10px; border-radius:6px; border:1px solid #d1dbe8; background:white;}
+.chill-toggle { margin-left:6px; font-size:14px; color:#374151; }
+
+/* canvas */
+.map-canvas { position:relative; height:720px; background: linear-gradient(180deg,#ecf6ff,#f8fbff); border-radius:12px; padding:18px; overflow:auto; border: 2px solid #e6f0ff; box-shadow: 0 6px 18px rgba(59,130,246,0.06); }
+.node { position:absolute; width:160px; padding:10px; border-radius:12px; cursor:pointer; transition:transform .18s ease, box-shadow .18s ease; display:flex; align-items:center; justify-content:center; text-align:center; box-shadow: 0 6px 18px rgba(0,0,0,0.08); }
+.node .node-inner { position:relative; width:100%; }
+.node .lock { position:absolute; right:6px; top:4px; font-size:12px; color:#ef4444; }
+.node .done { position:absolute; right:6px; top:4px; font-size:14px; color:#10b981; }
+
+.node.locked { background:linear-gradient(180deg,#f3f4f6,#eef2ff); color:#94a3b8; border:1px dashed #cbd5e1; transform:scale(.98); pointer-events: none; }
+.node.unlocked { background: linear-gradient(135deg,#6366f1,#3b82f6); color:white; }
+.node.completed { background: linear-gradient(135deg,#06b6d4,#3b82f6); color:white; box-shadow:0 12px 30px rgba(59,130,246,0.15); transform:scale(1.02); }
+
+.node.unlocked:hover { transform:scale(1.05); box-shadow:0 18px 40px rgba(59,130,246,0.12); }
+
+/* svg layer */
+.connections { position:absolute; left:0; top:0; width:100%; height:100%; pointer-events:none; }
+
+/* sidebar */
+.sidebar { width:400px; background:white; padding:18px; border-radius:12px; border:1px solid #e6eef8; box-shadow:0 6px 18px rgba(2,6,23,0.04); }
+.profile h3 { margin:0 0 8px 0; }
+.badges { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:12px; }
+.badge { background:linear-gradient(90deg,#ffd6a5,#ffb4a2); padding:6px 10px; border-radius:8px; font-size:12px; box-shadow:0 6px 18px rgba(0,0,0,0.04); }
+.panel h2 { margin-top:8px; margin-bottom:6px; }
+.panel pre.code { background:#0f172a; color:#fcd34d; padding:12px; border-radius:8px; white-space:pre-wrap; margin:8px 0; }
+
+/* actions */
+.sidebar-actions { display:flex; gap:8px; margin-top:10px; }
+.primary { background:#2563eb; color:white; padding:8px 12px; border-radius:8px; border:0; cursor:pointer; }
+.secondary { background:#e6f0ff; color:#1f2937; padding:8px 12px; border-radius:8px; border:0; cursor:pointer; }
+.ghost { background:transparent; color:#374151; padding:8px 12px; border-radius:8px; border:1px solid #e6eef8; cursor:pointer; }
+.chill-box { margin-top:10px; background:#ecfdf5; padding:8px; border-radius:8px; color:#065f46; }
+
+/* modal backdrop */
+.modal-backdrop { position:fixed; inset:0; background: rgba(2,6,23,0.45); display:flex; align-items:center; justify-content:center; z-index:90; }
+.challenge-modal, .break-modal { background:white; padding:20px; border-radius:12px; width:420px; box-shadow:0 18px 60px rgba(2,6,23,0.45); }
+.challenge-box input { width:100%; padding:10px; margin-top:8px; border-radius:8px; border:1px solid #d1dbe8; }
+.challenge-actions { display:flex; gap:8px; margin-top:8px; }
+.feedback.ok { color:#059669; margin-top:8px; }
+.feedback.fail { color:#ef4444; margin-top:8px; }
+
+/* break breathing UI */
+.breath-circle { width:120px; height:120px; border-radius:999px; margin:10px auto; background: linear-gradient(90deg,#93c5fd,#a78bfa); animation: breathe 4s ease-in-out infinite; }
+@keyframes breathe {
+  0% { transform: scale(0.85); opacity:.8; }
+  50% { transform: scale(1.05); opacity:1; }
+  100% { transform: scale(0.85); opacity:.8; }
+}
+.timer { text-align:center; font-weight:700; margin-top:8px; }
+
+/* responsive */
+@media (max-width: 1100px) {
+  .km-container { flex-direction:column; gap:12px; padding:12px; }
+  .km-left { width:100%; }
+  .sidebar { width:100%; }
+}
